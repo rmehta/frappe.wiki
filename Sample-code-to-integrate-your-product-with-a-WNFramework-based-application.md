@@ -1,1 +1,1 @@
-See [webnotes/utils/webclient.py](https://github.com/webnotes/wnframework/blob/master/webnotes/utils/webclient.py)
+See [webnotes/wn-client](https://github.com/webnotes/wn-client)
