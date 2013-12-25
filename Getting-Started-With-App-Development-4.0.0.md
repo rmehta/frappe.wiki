@@ -13,19 +13,20 @@
 1. In bench, create a `sites` folder. This is where sites will exist.
 1. Install `webnotes` and `erpnext`. For develop mode, checkout repositories in `bench` and run `python setup.py develop` in each app.
 1. In create `sites/apps.txt` for list of globally installable apps.
+1. For executing command line `webnotes` the working directory must be `sites`
 
 Final Directory structure should be:
 
 ```
 - bench
-  - webnotes
-  - erpnext
+  + webnotes
+  + erpnext
   - sites
-    - apps.txt
-    - languages.txt
-    - assets
-    - site1
-    - site2
+    apps.txt
+    languages.txt
+    + assets
+    + site1
+    + site2
 ```
 
 ## Creating a New App
