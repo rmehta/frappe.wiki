@@ -14,6 +14,20 @@
 1. Install `webnotes` and `erpnext`. For develop mode, checkout repositories in `bench` and run `python setup.py develop` in each app.
 1. In create `sites/apps.txt` for list of globally installable apps.
 
+Final Directory structure should be:
+
+```
+- bench
+  - webnotes
+  - erpnext
+  - sites
+    - apps.txt
+    - languages.txt
+    - assets
+    - site1
+    - site2
+```
+
 ## Creating a New App
 
 1. Add setup.py
@@ -31,13 +45,20 @@
 
 ### Hooks
 
+Hooks are events that are called from `webnotes` or any application. Hooks.txt is a simple key value pair, with multiple values possible per key. Hooks could be values or routes to a function name depending on what the caller will do. There is no standard for a caller.
+
 #### Application Name and Description
 
-- app_name
-- app_description
-- app_publisher
-- app_color
-- app_icons
+- `app_name`
+- `app_description`
+- `app_publisher`
+- `app_color`
+- `app_icons`
+
+#### Installation
+
+- `before_install` (method)
+- `after_install` (method)
 
 #### Build Includes
 
